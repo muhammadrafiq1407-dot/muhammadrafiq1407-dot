@@ -12,7 +12,6 @@
 
 ---
 
-### 🛠️ Languages & Tools
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -25,7 +24,7 @@
 
 <br>
 
-### 📊 GitHub Stats
+
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=muhammadrafiq1407-dot&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
